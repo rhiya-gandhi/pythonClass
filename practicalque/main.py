@@ -44,7 +44,6 @@ class dept:
 
 class merit_students(student):
     def calculate_grade(self):
-        
         bonus_marks = min(self.get_marks() + 5 , 100)
         print("Marks after bonus:", bonus_marks)
         return grade.calculate_grade(bonus_marks)
