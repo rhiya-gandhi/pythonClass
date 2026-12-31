@@ -39,3 +39,12 @@ print(tips['tipp'])
 # [ ] 11. Filter customers whose total_bill is greater than 30.
 cust = tips[tips['total_bill'] > 10]
 print(cust)
+#12scatter diagram
+import matplotlib.pyplot as plt
+plt.figure(figsize=(8,4))
+plt.scatter(tips['total_bill'],tips['tip'])
+plt.title('compare tip and bill')
+plt.xlabel('total-bill')
+plt.ylabel('tip')
+plt.grid(True)
+plt.show()
